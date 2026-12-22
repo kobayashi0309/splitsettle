@@ -1,0 +1,29 @@
+{
+  "runId": "mq4kh9",
+  "network": "testnet",
+  "horizon": "https://horizon-testnet.stellar.org",
+  "accounts": {
+    "Alice": "GDFCYVPZPVQ665GU6UVVI3J6C67SZMMIPPIBBDXTNUWC5PATHBYVCTE3",
+    "Bob": "GDIM6AFM3OTYDWO7FYEV76JMQTUU7GM4SGITDFOD6WFAJQ73UUFEEBIH",
+    "Carol": "GCSPEATASDMTMNJNPBQDBOAB74JKLHOUBPQVAIYPBJMOABU4BCAAK627"
+  },
+  "settlements": [
+    {
+      "from": "Bob",
+      "to": "Alice",
+      "amountXLM": "10.0000000",
+      "hash": "99d195a506985e7c2769b5b89e5e1790f021d18f6b4feaf4d5702c3d86c27067",
+      "ledger": 6377373,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/99d195a506985e7c2769b5b89e5e1790f021d18f6b4feaf4d5702c3d86c27067"
+    },
+    {
+      "from": "Carol",
+      "to": "Alice",
+      "amountXLM": "10.0000000",
+      "hash": "ca61c73d8b527115cb95511bbe9ef2ea295189329d962ccd6609024934f0df7d",
+      "ledger": 6377394,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/ca61c73d8b527115cb95511bbe9ef2ea295189329d962ccd6609024934f0df7d"
+    }
+  ],
+  "completedAt": "2026-12-22T03:37:07.128Z"
+}
